@@ -1,0 +1,727 @@
+{
+  "season": "25/26",
+  "pass_type": "ikon_base",
+  "resorts": [
+    {
+      "name": "Winter Park",
+      "location": {"city": "Winter Park", "state": "Colorado", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": null,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 3060,
+        "skiable_acres": 3081,
+        "trail_count": 166,
+        "lift_count": 24,
+        "beginner_pct": 8,
+        "intermediate_pct": 18,
+        "advanced_pct": 74
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 345,
+        "base_elevation_ft": 9000,
+        "summit_elevation_ft": 12060
+      }
+    },
+    {
+      "name": "Copper Mountain",
+      "location": {"city": "Frisco", "state": "Colorado", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": null,
+      "blackout_dates": [],
+      "terrain": {
+        "vertical_drop_ft": 2738,
+        "skiable_acres": 2465,
+        "trail_count": 140,
+        "lift_count": 23,
+        "beginner_pct": 21,
+        "intermediate_pct": 25,
+        "advanced_pct": 54
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 280,
+        "base_elevation_ft": 9712,
+        "summit_elevation_ft": 12313
+      }
+    },
+    {
+      "name": "Eldora Mountain",
+      "location": {"city": "Nederland", "state": "Colorado", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": null,
+      "blackout_dates": [],
+      "terrain": {
+        "vertical_drop_ft": 1400,
+        "skiable_acres": 680,
+        "trail_count": 53,
+        "lift_count": 10,
+        "beginner_pct": 20,
+        "intermediate_pct": 50,
+        "advanced_pct": 30
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 300,
+        "base_elevation_ft": 9200,
+        "summit_elevation_ft": 10800
+      }
+    },
+    {
+      "name": "Palisades Tahoe",
+      "location": {"city": "Olympic Valley", "state": "California", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": null,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 2850,
+        "skiable_acres": 6000,
+        "trail_count": 187,
+        "lift_count": 26,
+        "beginner_pct": 25,
+        "intermediate_pct": 43,
+        "advanced_pct": 32
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 400,
+        "base_elevation_ft": 6200,
+        "summit_elevation_ft": 9050
+      }
+    },
+    {
+      "name": "Mammoth Mountain",
+      "location": {"city": "Mammoth Lakes", "state": "California", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": null,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 3100,
+        "skiable_acres": 3500,
+        "trail_count": 175,
+        "lift_count": 25,
+        "beginner_pct": 15,
+        "intermediate_pct": 26,
+        "advanced_pct": 59
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 400,
+        "base_elevation_ft": 7953,
+        "summit_elevation_ft": 11053
+      }
+    },
+    {
+      "name": "June Mountain",
+      "location": {"city": "June Lake", "state": "California", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": null,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 2590,
+        "skiable_acres": 1500,
+        "trail_count": 41,
+        "lift_count": 7,
+        "beginner_pct": 15,
+        "intermediate_pct": 40,
+        "advanced_pct": 45
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 250,
+        "base_elevation_ft": 7545,
+        "summit_elevation_ft": 10090
+      }
+    },
+    {
+      "name": "Big Bear Mountain",
+      "location": {"city": "Big Bear Lake", "state": "California", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": null,
+      "blackout_dates": [],
+      "terrain": {
+        "vertical_drop_ft": 1200,
+        "skiable_acres": 240,
+        "trail_count": 31,
+        "lift_count": 14,
+        "beginner_pct": 35,
+        "intermediate_pct": 40,
+        "advanced_pct": 25
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 100,
+        "base_elevation_ft": 7000,
+        "summit_elevation_ft": 8200
+      }
+    },
+    {
+      "name": "Snow Valley",
+      "location": {"city": "Running Springs", "state": "California", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": null,
+      "blackout_dates": [],
+      "terrain": {
+        "vertical_drop_ft": 1041,
+        "skiable_acres": 240,
+        "trail_count": 32,
+        "lift_count": 9,
+        "beginner_pct": 14,
+        "intermediate_pct": 45,
+        "advanced_pct": 41
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 93,
+        "base_elevation_ft": 6800,
+        "summit_elevation_ft": 7841
+      }
+    },
+    {
+      "name": "Stratton",
+      "location": {"city": "Stratton Mountain", "state": "Vermont", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": null,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 2003,
+        "skiable_acres": 670,
+        "trail_count": 99,
+        "lift_count": 14,
+        "beginner_pct": 42,
+        "intermediate_pct": 31,
+        "advanced_pct": 27
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 180,
+        "base_elevation_ft": 1872,
+        "summit_elevation_ft": 3875
+      }
+    },
+    {
+      "name": "Sugarbush",
+      "location": {"city": "Warren", "state": "Vermont", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": null,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 2600,
+        "skiable_acres": 484,
+        "trail_count": 111,
+        "lift_count": 16,
+        "beginner_pct": 20,
+        "intermediate_pct": 45,
+        "advanced_pct": 35
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 250,
+        "base_elevation_ft": 1483,
+        "summit_elevation_ft": 4083
+      }
+    },
+    {
+      "name": "Snowshoe",
+      "location": {"city": "Snowshoe", "state": "West Virginia", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": null,
+      "blackout_dates": [],
+      "terrain": {
+        "vertical_drop_ft": 1500,
+        "skiable_acres": 257,
+        "trail_count": 60,
+        "lift_count": 14,
+        "beginner_pct": 40,
+        "intermediate_pct": 33,
+        "advanced_pct": 27
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 180,
+        "base_elevation_ft": 3348,
+        "summit_elevation_ft": 4848
+      }
+    },
+    {
+      "name": "Solitude",
+      "location": {"city": "Solitude", "state": "Utah", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": null,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 2047,
+        "skiable_acres": 1200,
+        "trail_count": 82,
+        "lift_count": 8,
+        "beginner_pct": 10,
+        "intermediate_pct": 40,
+        "advanced_pct": 50
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 500,
+        "base_elevation_ft": 7988,
+        "summit_elevation_ft": 10488
+      }
+    },
+    {
+      "name": "Tremblant",
+      "location": {"city": "Mont-Tremblant", "state": "Quebec", "country": "Canada"},
+      "pass_type": "ikon_base",
+      "max_days": null,
+      "blackout_dates": [],
+      "terrain": {
+        "vertical_drop_ft": 2116,
+        "skiable_acres": 755,
+        "trail_count": 102,
+        "lift_count": 14,
+        "beginner_pct": 19,
+        "intermediate_pct": 30,
+        "advanced_pct": 51
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 156,
+        "base_elevation_ft": 755,
+        "summit_elevation_ft": 2871
+      }
+    },
+    {
+      "name": "Blue Mountain",
+      "location": {"city": "Blue Mountains", "state": "Ontario", "country": "Canada"},
+      "pass_type": "ikon_base",
+      "max_days": null,
+      "blackout_dates": [],
+      "terrain": {
+        "vertical_drop_ft": 720,
+        "skiable_acres": 364,
+        "trail_count": 43,
+        "lift_count": 11,
+        "beginner_pct": 28,
+        "intermediate_pct": 37,
+        "advanced_pct": 35
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 86,
+        "base_elevation_ft": 770,
+        "summit_elevation_ft": 1490
+      }
+    },
+    {
+      "name": "Steamboat",
+      "location": {"city": "Steamboat Springs", "state": "Colorado", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 3668,
+        "skiable_acres": 2965,
+        "trail_count": 169,
+        "lift_count": 18,
+        "beginner_pct": 14,
+        "intermediate_pct": 42,
+        "advanced_pct": 44
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 325,
+        "base_elevation_ft": 6900,
+        "summit_elevation_ft": 10568
+      }
+    },
+    {
+      "name": "Arapahoe Basin",
+      "location": {"city": "Dillon", "state": "Colorado", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": [],
+      "terrain": {
+        "vertical_drop_ft": 2270,
+        "skiable_acres": 1428,
+        "trail_count": 145,
+        "lift_count": 9,
+        "beginner_pct": 7,
+        "intermediate_pct": 20,
+        "advanced_pct": 73
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 350,
+        "base_elevation_ft": 10800,
+        "summit_elevation_ft": 13050
+      }
+    },
+    {
+      "name": "Crystal Mountain",
+      "location": {"city": "Crystal Mountain", "state": "Washington", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 3100,
+        "skiable_acres": 2600,
+        "trail_count": 57,
+        "lift_count": 11,
+        "beginner_pct": 11,
+        "intermediate_pct": 54,
+        "advanced_pct": 35
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 348,
+        "base_elevation_ft": 4400,
+        "summit_elevation_ft": 7012
+      }
+    },
+    {
+      "name": "Killington",
+      "location": {"city": "Killington", "state": "Vermont", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 3050,
+        "skiable_acres": 1509,
+        "trail_count": 155,
+        "lift_count": 21,
+        "beginner_pct": 28,
+        "intermediate_pct": 33,
+        "advanced_pct": 39
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 250,
+        "base_elevation_ft": 1165,
+        "summit_elevation_ft": 4241
+      }
+    },
+    {
+      "name": "Pico",
+      "location": {"city": "Killington", "state": "Vermont", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 1967,
+        "skiable_acres": 267,
+        "trail_count": 58,
+        "lift_count": 7,
+        "beginner_pct": 13,
+        "intermediate_pct": 45,
+        "advanced_pct": 42
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 250,
+        "base_elevation_ft": 2000,
+        "summit_elevation_ft": 3967
+      }
+    },
+    {
+      "name": "Mt. Bachelor",
+      "location": {"city": "Bend", "state": "Oregon", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 3365,
+        "skiable_acres": 4323,
+        "trail_count": 122,
+        "lift_count": 15,
+        "beginner_pct": 15,
+        "intermediate_pct": 35,
+        "advanced_pct": 50
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 410,
+        "base_elevation_ft": 5700,
+        "summit_elevation_ft": 9065
+      }
+    },
+    {
+      "name": "Schweitzer",
+      "location": {"city": "Sandpoint", "state": "Idaho", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 2400,
+        "skiable_acres": 2900,
+        "trail_count": 92,
+        "lift_count": 10,
+        "beginner_pct": 10,
+        "intermediate_pct": 40,
+        "advanced_pct": 50
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 300,
+        "base_elevation_ft": 4000,
+        "summit_elevation_ft": 6400
+      }
+    },
+    {
+      "name": "Big Sky",
+      "location": {"city": "Big Sky", "state": "Montana", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 4350,
+        "skiable_acres": 5850,
+        "trail_count": 317,
+        "lift_count": 40,
+        "beginner_pct": 18,
+        "intermediate_pct": 44,
+        "advanced_pct": 38
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 400,
+        "base_elevation_ft": 7500,
+        "summit_elevation_ft": 11166
+      }
+    },
+    {
+      "name": "Loon Mountain",
+      "location": {"city": "Lincoln", "state": "New Hampshire", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 2190,
+        "skiable_acres": 403,
+        "trail_count": 73,
+        "lift_count": 14,
+        "beginner_pct": 6,
+        "intermediate_pct": 45,
+        "advanced_pct": 49
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 125,
+        "base_elevation_ft": 950,
+        "summit_elevation_ft": 3050
+      }
+    },
+    {
+      "name": "Taos",
+      "location": {"city": "Taos Ski Valley", "state": "New Mexico", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 3131,
+        "skiable_acres": 1294,
+        "trail_count": 119,
+        "lift_count": 13,
+        "beginner_pct": 24,
+        "intermediate_pct": 25,
+        "advanced_pct": 51
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 305,
+        "base_elevation_ft": 9207,
+        "summit_elevation_ft": 12481
+      }
+    },
+    {
+      "name": "Brighton",
+      "location": {"city": "Brighton", "state": "Utah", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 1875,
+        "skiable_acres": 1050,
+        "trail_count": 66,
+        "lift_count": 7,
+        "beginner_pct": 21,
+        "intermediate_pct": 40,
+        "advanced_pct": 39
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 500,
+        "base_elevation_ft": 8755,
+        "summit_elevation_ft": 10500
+      }
+    },
+    {
+      "name": "Snowbird",
+      "location": {"city": "Snowbird", "state": "Utah", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 3240,
+        "skiable_acres": 2500,
+        "trail_count": 169,
+        "lift_count": 14,
+        "beginner_pct": 27,
+        "intermediate_pct": 38,
+        "advanced_pct": 35
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 500,
+        "base_elevation_ft": 7760,
+        "summit_elevation_ft": 11000
+      }
+    },
+    {
+      "name": "Sunday River",
+      "location": {"city": "Newry", "state": "Maine", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 2340,
+        "skiable_acres": 870,
+        "trail_count": 135,
+        "lift_count": 19,
+        "beginner_pct": 30,
+        "intermediate_pct": 36,
+        "advanced_pct": 34
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 167,
+        "base_elevation_ft": 800,
+        "summit_elevation_ft": 3140
+      }
+    },
+    {
+      "name": "Sugarloaf",
+      "location": {"city": "Carrabassett Valley", "state": "Maine", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 2820,
+        "skiable_acres": 1360,
+        "trail_count": 176,
+        "lift_count": 15,
+        "beginner_pct": 23,
+        "intermediate_pct": 34,
+        "advanced_pct": 43
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 200,
+        "base_elevation_ft": 1417,
+        "summit_elevation_ft": 4237
+      }
+    },
+    {
+      "name": "Camelback",
+      "location": {"city": "Tannersville", "state": "Pennsylvania", "country": "USA"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": [],
+      "terrain": {
+        "vertical_drop_ft": 800,
+        "skiable_acres": 166,
+        "trail_count": 39,
+        "lift_count": 16,
+        "beginner_pct": 39,
+        "intermediate_pct": 26,
+        "advanced_pct": 35
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 42,
+        "base_elevation_ft": 1239,
+        "summit_elevation_ft": 2133
+      }
+    },
+    {
+      "name": "Sun Peaks",
+      "location": {"city": "Sun Peaks", "state": "British Columbia", "country": "Canada"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 2894,
+        "skiable_acres": 4270,
+        "trail_count": 137,
+        "lift_count": 13,
+        "beginner_pct": 10,
+        "intermediate_pct": 58,
+        "advanced_pct": 32
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 220,
+        "base_elevation_ft": 4117,
+        "summit_elevation_ft": 6867
+      }
+    },
+    {
+      "name": "Revelstoke",
+      "location": {"city": "Revelstoke", "state": "British Columbia", "country": "Canada"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 5620,
+        "skiable_acres": 3121,
+        "trail_count": 69,
+        "lift_count": 5,
+        "beginner_pct": 12,
+        "intermediate_pct": 43,
+        "advanced_pct": 45
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 420,
+        "base_elevation_ft": 1680,
+        "summit_elevation_ft": 7300
+      }
+    },
+    {
+      "name": "Panorama",
+      "location": {"city": "Panorama", "state": "British Columbia", "country": "Canada"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"],
+      "terrain": {
+        "vertical_drop_ft": 4265,
+        "skiable_acres": 2975,
+        "trail_count": 144,
+        "lift_count": 11,
+        "beginner_pct": 10,
+        "intermediate_pct": 35,
+        "advanced_pct": 55
+      },
+      "snow": {
+        "avg_annual_snowfall_in": 204,
+        "base_elevation_ft": 3773,
+        "summit_elevation_ft": 8038
+      }
+    },
+    {
+      "name": "Niseko United",
+      "location": {"city": "Kutchan", "state": "Hokkaido", "country": "Japan"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"]
+    },
+    {
+      "name": "Thredbo",
+      "location": {"city": "Thredbo", "state": "New South Wales", "country": "Australia"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": []
+    },
+    {
+      "name": "Chamonix Mont-Blanc",
+      "location": {"city": "Chamonix", "state": "Haute-Savoie", "country": "France"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"]
+    },
+    {
+      "name": "Zermatt Matterhorn",
+      "location": {"city": "Zermatt", "state": "Valais", "country": "Switzerland"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": []
+    },
+    {
+      "name": "Dolomiti Superski",
+      "location": {"city": "Cortina d'Ampezzo", "state": "Veneto", "country": "Italy"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"]
+    },
+    {
+      "name": "Ischgl",
+      "location": {"city": "Ischgl", "state": "Tyrol", "country": "Austria"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"]
+    },
+    {
+      "name": "Ski Big 3",
+      "location": {"city": "Banff", "state": "Alberta", "country": "Canada"},
+      "pass_type": "ikon_base",
+      "max_days": 5,
+      "blackout_dates": ["2025-12-26", "2025-12-27", "2025-12-28", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-17", "2026-01-18", "2026-02-15", "2026-02-16"]
+    }
+  ]
+}
